@@ -1,0 +1,7 @@
+langchain>=0.0.300   # or the latest stable version that contains Ollama & Chroma wrappers
+sentence-transformers
+chromadb
+ollama
+python-dotenv
+tqdm
+faiss-cpu
